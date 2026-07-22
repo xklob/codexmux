@@ -1,0 +1,5 @@
+{"timestamp":"2026-07-21T10:02:00Z","type":"session_meta","payload":{"id":"child-2","cli_version":"0.144.6","agent_path":"/root/child-two","parent_thread_id":"root-session","forked_from_id":"root-session"}}
+{"timestamp":"2026-07-21T10:02:01Z","type":"turn_context","payload":{"model":"gpt-small","effort":"low"}}
+{"timestamp":"2026-07-21T10:02:02Z","type":"event_msg","payload":{"type":"token_count","info":{"total_token_usage":{"total_tokens":700}}}}
+{"timestamp":"2026-07-21T10:02:03Z","type":"event_msg","payload":{"type":"task_started","turn_id":"child-turn"}}
+{"timestamp":"2026-07-21T10:02:04Z","type":"event_msg","payload":{"type":"turn_aborted","turn_id":"child-turn","reason":"interrupted"}}

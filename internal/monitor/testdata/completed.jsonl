@@ -1,0 +1,5 @@
+{"timestamp":"2026-07-21T09:00:00Z","type":"session_meta","payload":{"id":"completed-session","cli_version":"0.144.1","agent_path":"/root"}}
+{"timestamp":"2026-07-21T09:00:01Z","type":"turn_context","payload":{"model":"gpt-complete","effort":"medium"}}
+{"timestamp":"2026-07-21T09:00:02Z","type":"event_msg","payload":{"type":"task_started","turn_id":"done-turn"}}
+{"timestamp":"2026-07-21T09:00:03Z","type":"event_msg","payload":{"type":"token_count","info":{"total_token_usage":{"total_tokens":321}}}}
+{"timestamp":"2026-07-21T09:00:04Z","type":"event_msg","payload":{"type":"task_complete","last_agent_message":"Finished the requested verification.","turn_id":"done-turn"}}

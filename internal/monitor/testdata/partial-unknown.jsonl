@@ -1,0 +1,4 @@
+{"timestamp":"2026-07-21T11:00:00Z","type":"session_meta","payload":{"id":"partial-session","cli_version":"0.144.6","agent_path":"/root"}}
+{"timestamp":"2026-07-21T11:00:01Z","type":"future_top_level","payload":{"type":"future_event","value":42}}
+{"timestamp":"2026-07-21T11:00:02Z","type":"event_msg","payload":{"type":"token_count","info":{"total_token_usage":{"total_tokens":99}}}}
+{"timestamp":"2026-07-21T11:00:03Z","type":"event_msg","payload":{"type":"agent_message"
